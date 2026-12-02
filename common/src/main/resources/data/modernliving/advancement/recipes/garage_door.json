@@ -14,7 +14,7 @@
     "has_the_recipe": {
       "trigger": "minecraft:recipe_unlocked",
       "conditions": {
-        "recipe": "modernliving:garage_door"
+        "recipes": "modernliving:garage_door"
       }
     }
   },

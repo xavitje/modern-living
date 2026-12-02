@@ -24,7 +24,7 @@
     "has_the_recipe": {
       "trigger": "minecraft:recipe_unlocked",
       "conditions": {
-        "recipe": "modernliving:armchair_blue"
+        "recipes": "modernliving:armchair_blue"
       }
     }
   },

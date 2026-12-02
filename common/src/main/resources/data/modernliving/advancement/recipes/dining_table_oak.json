@@ -24,7 +24,7 @@
     "has_the_recipe": {
       "trigger": "minecraft:recipe_unlocked",
       "conditions": {
-        "recipe": "modernliving:dining_table_oak"
+        "recipes": "modernliving:dining_table_oak"
       }
     }
   },

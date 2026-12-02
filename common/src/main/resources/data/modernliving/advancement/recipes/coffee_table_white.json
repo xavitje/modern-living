@@ -24,7 +24,7 @@
     "has_the_recipe": {
       "trigger": "minecraft:recipe_unlocked",
       "conditions": {
-        "recipe": "modernliving:coffee_table_white"
+        "recipes": "modernliving:coffee_table_white"
       }
     }
   },

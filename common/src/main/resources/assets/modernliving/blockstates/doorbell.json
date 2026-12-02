@@ -6,12 +6,26 @@
     "facing=north,mode=1": {
       "model": "modernliving:block/doorbell_mode_1"
     },
+    "facing=north,mode=2": {
+      "model": "modernliving:block/doorbell_mode_0"
+    },
+    "facing=north,mode=3": {
+      "model": "modernliving:block/doorbell_mode_0"
+    },
     "facing=east,mode=0": {
       "model": "modernliving:block/doorbell_mode_0",
       "y": 90
     },
     "facing=east,mode=1": {
       "model": "modernliving:block/doorbell_mode_1",
+      "y": 90
+    },
+    "facing=east,mode=2": {
+      "model": "modernliving:block/doorbell_mode_0",
+      "y": 90
+    },
+    "facing=east,mode=3": {
+      "model": "modernliving:block/doorbell_mode_0",
       "y": 90
     },
     "facing=south,mode=0": {
@@ -22,12 +36,28 @@
       "model": "modernliving:block/doorbell_mode_1",
       "y": 180
     },
+    "facing=south,mode=2": {
+      "model": "modernliving:block/doorbell_mode_0",
+      "y": 180
+    },
+    "facing=south,mode=3": {
+      "model": "modernliving:block/doorbell_mode_0",
+      "y": 180
+    },
     "facing=west,mode=0": {
       "model": "modernliving:block/doorbell_mode_0",
       "y": 270
     },
     "facing=west,mode=1": {
       "model": "modernliving:block/doorbell_mode_1",
+      "y": 270
+    },
+    "facing=west,mode=2": {
+      "model": "modernliving:block/doorbell_mode_0",
+      "y": 270
+    },
+    "facing=west,mode=3": {
+      "model": "modernliving:block/doorbell_mode_0",
       "y": 270
     }
   }

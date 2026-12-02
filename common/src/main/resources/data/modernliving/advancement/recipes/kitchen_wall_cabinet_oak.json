@@ -24,7 +24,7 @@
     "has_the_recipe": {
       "trigger": "minecraft:recipe_unlocked",
       "conditions": {
-        "recipe": "modernliving:kitchen_wall_cabinet_oak"
+        "recipes": "modernliving:kitchen_wall_cabinet_oak"
       }
     }
   },

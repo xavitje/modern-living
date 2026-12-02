@@ -24,7 +24,7 @@
     "has_the_recipe": {
       "trigger": "minecraft:recipe_unlocked",
       "conditions": {
-        "recipe": "modernliving:armchair_camel"
+        "recipes": "modernliving:armchair_camel"
       }
     }
   },

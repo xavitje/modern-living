@@ -24,7 +24,7 @@
     "has_the_recipe": {
       "trigger": "minecraft:recipe_unlocked",
       "conditions": {
-        "recipe": "modernliving:wall_light"
+        "recipes": "modernliving:wall_light"
       }
     }
   },

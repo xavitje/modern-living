@@ -84,6 +84,7 @@ public class FurnitureBlock extends Block implements EntityBlock {
     static VoxelShape shape(double[][] boxes, Direction d) {
         VoxelShape s = Shapes.empty();
         for (double[] b : boxes) {
+            if (b[1] >= 16 || b[4] <= b[1]) continue; // belongs to the other half of a tall piece
             double x1 = b[0], z1 = b[2], x2 = b[3], z2 = b[5];
             double[] r = switch (d) {
                 case SOUTH -> new double[]{16 - x2, 16 - z2, 16 - x1, 16 - z1};

@@ -24,7 +24,7 @@
     "has_the_recipe": {
       "trigger": "minecraft:recipe_unlocked",
       "conditions": {
-        "recipe": "modernliving:sofa_light_gray"
+        "recipes": "modernliving:sofa_light_gray"
       }
     }
   },

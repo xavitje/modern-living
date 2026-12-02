@@ -404,13 +404,16 @@ def main():
                  {"textures": {"particle": model_json(p["draw"](p["variants"][0]))["textures"]["particle"]}})
         # blockstate
         variants = {}
+        looks = list(p["variants"])
+        if "mode" in looks[0]:  # MODE runs 0..3 for every piece; the unused values look like "off"
+            looks += [dict(looks[0], mode=m) for m in range(len(looks), 4)]
         for facing, y in ROT.items():
-            for st in p["variants"]:
+            for st in looks:
                 keys = [f"facing={facing}"] + [f"{k}={str(v).lower()}" for k, v in st.items()]
                 halves = [("half=lower", None), ("half=upper", id + "_upper")] if p["kind"] == "tall" else [(None, None)]
                 for half, override in halves:
                     k = ",".join(keys + ([half] if half else []))
-                    m = {"model": f"{NS}:block/{override or models[json.dumps(st, sort_keys=True)]}"}
+                    m = {"model": f"{NS}:block/{override or models[json.dumps(dict(st, mode=0) if st.get("mode", 0) >= len(p["variants"]) else st, sort_keys=True)]}"}
                     if y and not override:
                         m["y"] = y
                     variants[k] = m
@@ -444,7 +447,7 @@ def main():
               "key": {k: "minecraft:" + v for k, v in r["key"].items()}, "result": {"id": f"{NS}:{id}", "count": r["count"]}})
         unlock = sorted(set(r["key"].values()))[:3]
         crit = {f"has_{i}": {"trigger": "minecraft:inventory_changed", "conditions": {"items": [{"items": "minecraft:" + i}]}} for i in unlock}
-        crit["has_the_recipe"] = {"trigger": "minecraft:recipe_unlocked", "conditions": {"recipe": f"{NS}:{id}"}}
+        crit["has_the_recipe"] = {"trigger": "minecraft:recipe_unlocked", "conditions": {"recipes": f"{NS}:{id}"}}
         dump(os.path.join(D, "advancement/recipes", id + ".json"),
              {"parent": "minecraft:recipes/root", "criteria": crit, "requirements": [list(crit)],
               "rewards": {"recipes": [f"{NS}:{id}"]}})

@@ -34,7 +34,7 @@
     "has_the_recipe": {
       "trigger": "minecraft:recipe_unlocked",
       "conditions": {
-        "recipe": "modernliving:table_lamp"
+        "recipes": "modernliving:table_lamp"
       }
     }
   },
