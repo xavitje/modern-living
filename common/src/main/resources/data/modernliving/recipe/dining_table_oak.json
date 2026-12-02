@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "SSS",
+    "P P",
+    "P P"
+  ],
+  "key": {
+    "S": "minecraft:birch_slab",
+    "P": "minecraft:birch_planks"
+  },
+  "result": {
+    "id": "modernliving:dining_table_oak",
+    "count": 1
+  }
+}

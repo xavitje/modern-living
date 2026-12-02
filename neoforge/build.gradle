@@ -1,0 +1,28 @@
+plugins {
+    id 'net.neoforged.moddev' version "${moddev_version}"
+}
+
+base { archivesName = "modern-living-neoforge" }
+
+neoForge {
+    version = project.neoforge_version
+
+    runs {
+        client { client() }
+        server { server(); programArgument '--nogui' }
+    }
+
+    mods {
+        modernliving { sourceSet sourceSets.main }
+    }
+}
+
+processResources {
+    def props = [version: project.version]
+    inputs.properties props
+    filesMatching("META-INF/neoforge.mods.toml") { expand props }
+}
+
+jar {
+    from(rootProject.file("LICENSE")) { rename { "LICENSE_modernliving" } }
+}

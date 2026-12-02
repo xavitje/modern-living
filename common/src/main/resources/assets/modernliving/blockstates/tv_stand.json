@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "modernliving:block/tv_stand"
+    },
+    "facing=east": {
+      "model": "modernliving:block/tv_stand",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "modernliving:block/tv_stand",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "modernliving:block/tv_stand",
+      "y": 270
+    }
+  }
+}

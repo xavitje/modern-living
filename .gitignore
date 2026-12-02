@@ -1,0 +1,10 @@
+.gradle/
+build/
+*/build/
+fabric/run/
+neoforge/run/
+neoforge/runs/
+.idea/
+*.iml
+out/
+__pycache__/

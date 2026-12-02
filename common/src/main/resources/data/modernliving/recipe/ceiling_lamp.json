@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "C",
+    "T",
+    "W"
+  ],
+  "key": {
+    "C": "minecraft:iron_chain",
+    "T": "minecraft:torch",
+    "W": "minecraft:white_wool"
+  },
+  "result": {
+    "id": "modernliving:ceiling_lamp",
+    "count": 1
+  }
+}

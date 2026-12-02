@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "W",
+    "T",
+    "N"
+  ],
+  "key": {
+    "W": "minecraft:white_wool",
+    "T": "minecraft:torch",
+    "N": "minecraft:iron_ingot"
+  },
+  "result": {
+    "id": "modernliving:floor_lamp",
+    "count": 1
+  }
+}

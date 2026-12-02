@@ -1,0 +1,146 @@
+{
+  "parent": "block/block",
+  "textures": {
+    "black": "modernliving:block/black",
+    "lamp_on": "modernliving:block/lamp_on",
+    "particle": "modernliving:block/black"
+  },
+  "elements": [
+    {
+      "from": [
+        6,
+        6,
+        15
+      ],
+      "to": [
+        10,
+        12,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#black",
+          "uv": [
+            6,
+            4,
+            10,
+            10
+          ]
+        },
+        "south": {
+          "texture": "#black",
+          "uv": [
+            6,
+            4,
+            10,
+            10
+          ]
+        },
+        "east": {
+          "texture": "#black",
+          "uv": [
+            0,
+            4,
+            1,
+            10
+          ]
+        },
+        "west": {
+          "texture": "#black",
+          "uv": [
+            15,
+            4,
+            16,
+            10
+          ]
+        },
+        "up": {
+          "texture": "#black",
+          "uv": [
+            6,
+            15,
+            10,
+            16
+          ]
+        },
+        "down": {
+          "texture": "#black",
+          "uv": [
+            6,
+            0,
+            10,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        6,
+        8,
+        11
+      ],
+      "to": [
+        10,
+        11,
+        15
+      ],
+      "faces": {
+        "north": {
+          "texture": "#lamp_on",
+          "uv": [
+            6,
+            5,
+            10,
+            8
+          ]
+        },
+        "south": {
+          "texture": "#lamp_on",
+          "uv": [
+            6,
+            5,
+            10,
+            8
+          ]
+        },
+        "east": {
+          "texture": "#lamp_on",
+          "uv": [
+            1,
+            5,
+            5,
+            8
+          ]
+        },
+        "west": {
+          "texture": "#lamp_on",
+          "uv": [
+            11,
+            5,
+            15,
+            8
+          ]
+        },
+        "up": {
+          "texture": "#lamp_on",
+          "uv": [
+            6,
+            11,
+            10,
+            15
+          ]
+        },
+        "down": {
+          "texture": "#lamp_on",
+          "uv": [
+            6,
+            1,
+            10,
+            5
+          ]
+        }
+      }
+    }
+  ]
+}

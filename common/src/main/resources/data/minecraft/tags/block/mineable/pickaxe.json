@@ -1,0 +1,23 @@
+{
+  "replace": false,
+  "values": [
+    "modernliving:tv",
+    "modernliving:floor_lamp",
+    "modernliving:ceiling_lamp",
+    "modernliving:table_lamp",
+    "modernliving:wall_light",
+    "modernliving:fridge",
+    "modernliving:stove",
+    "modernliving:microwave",
+    "modernliving:kitchen_sink",
+    "modernliving:range_hood",
+    "modernliving:shower",
+    "modernliving:toilet",
+    "modernliving:bathroom_sink",
+    "modernliving:mirror",
+    "modernliving:computer",
+    "modernliving:laptop",
+    "modernliving:doorbell",
+    "modernliving:garage_door"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "modernliving:block/desk_oak"
+    },
+    "facing=east": {
+      "model": "modernliving:block/desk_oak",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "modernliving:block/desk_oak",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "modernliving:block/desk_oak",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "parent": "block/block",
+  "textures": {
+    "oak_plain": "modernliving:block/oak_plain",
+    "oak_doors": "modernliving:block/oak_doors",
+    "particle": "modernliving:block/oak_plain"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        4,
+        8
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#oak_doors",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#oak_plain",
+          "uv": [
+            0,
+            0,
+            16,
+            12
+          ]
+        },
+        "east": {
+          "texture": "#oak_plain",
+          "uv": [
+            0,
+            0,
+            8,
+            12
+          ]
+        },
+        "west": {
+          "texture": "#oak_plain",
+          "uv": [
+            8,
+            0,
+            16,
+            12
+          ]
+        },
+        "up": {
+          "texture": "#oak_plain",
+          "uv": [
+            0,
+            8,
+            16,
+            16
+          ]
+        },
+        "down": {
+          "texture": "#oak_plain",
+          "uv": [
+            0,
+            0,
+            16,
+            8
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "modernliving:bed_green"
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        },
+        {
+          "condition": "minecraft:block_state_property",
+          "block": "modernliving:bed_green",
+          "properties": {
+            "part": "head"
+          }
+        }
+      ]
+    }
+  ],
+  "random_sequence": "modernliving:blocks/bed_green"
+}

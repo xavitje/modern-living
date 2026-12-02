@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "PPP",
+    "PCP",
+    "PPP"
+  ],
+  "key": {
+    "P": "minecraft:birch_planks",
+    "C": "minecraft:chest"
+  },
+  "result": {
+    "id": "modernliving:wardrobe",
+    "count": 1
+  }
+}

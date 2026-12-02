@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "B",
+    "N"
+  ],
+  "key": {
+    "B": "minecraft:stone_button",
+    "N": "minecraft:note_block"
+  },
+  "result": {
+    "id": "modernliving:doorbell",
+    "count": 1
+  }
+}

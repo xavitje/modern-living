@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "modernliving:bed_white",
+    "modernliving:bed_light_gray",
+    "modernliving:bed_blue",
+    "modernliving:bed_green"
+  ]
+}

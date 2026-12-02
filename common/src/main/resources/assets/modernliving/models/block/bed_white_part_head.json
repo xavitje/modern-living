@@ -1,0 +1,352 @@
+{
+  "parent": "block/block",
+  "textures": {
+    "oak_plain": "modernliving:block/oak_plain",
+    "white": "modernliving:block/white",
+    "pillow": "modernliving:block/pillow",
+    "fabric_white": "modernliving:block/fabric_white",
+    "particle": "modernliving:block/oak_plain"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        4,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#oak_plain",
+          "uv": [
+            0,
+            12,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#oak_plain",
+          "uv": [
+            0,
+            12,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#oak_plain",
+          "uv": [
+            0,
+            12,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#oak_plain",
+          "uv": [
+            0,
+            12,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#oak_plain",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "down": {
+          "texture": "#oak_plain",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        20,
+        2
+      ],
+      "faces": {
+        "north": {
+          "texture": "#oak_plain",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#oak_plain",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#oak_plain",
+          "uv": [
+            14,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#oak_plain",
+          "uv": [
+            0,
+            0,
+            2,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#oak_plain",
+          "uv": [
+            0,
+            0,
+            16,
+            2
+          ]
+        },
+        "down": {
+          "texture": "#oak_plain",
+          "uv": [
+            0,
+            14,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        1,
+        4,
+        2
+      ],
+      "to": [
+        15,
+        8,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#white",
+          "uv": [
+            1,
+            8,
+            15,
+            12
+          ]
+        },
+        "south": {
+          "texture": "#white",
+          "uv": [
+            1,
+            8,
+            15,
+            12
+          ]
+        },
+        "east": {
+          "texture": "#white",
+          "uv": [
+            0,
+            8,
+            14,
+            12
+          ]
+        },
+        "west": {
+          "texture": "#white",
+          "uv": [
+            2,
+            8,
+            16,
+            12
+          ]
+        },
+        "up": {
+          "texture": "#white",
+          "uv": [
+            1,
+            2,
+            15,
+            16
+          ]
+        },
+        "down": {
+          "texture": "#white",
+          "uv": [
+            1,
+            0,
+            15,
+            14
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        2,
+        8,
+        2.5
+      ],
+      "to": [
+        14,
+        10,
+        7
+      ],
+      "faces": {
+        "north": {
+          "texture": "#pillow",
+          "uv": [
+            2,
+            6,
+            14,
+            8
+          ]
+        },
+        "south": {
+          "texture": "#pillow",
+          "uv": [
+            2,
+            6,
+            14,
+            8
+          ]
+        },
+        "east": {
+          "texture": "#pillow",
+          "uv": [
+            9,
+            6,
+            13.5,
+            8
+          ]
+        },
+        "west": {
+          "texture": "#pillow",
+          "uv": [
+            2.5,
+            6,
+            7,
+            8
+          ]
+        },
+        "up": {
+          "texture": "#pillow",
+          "uv": [
+            2,
+            2.5,
+            14,
+            7
+          ]
+        },
+        "down": {
+          "texture": "#pillow",
+          "uv": [
+            2,
+            9,
+            14,
+            13.5
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        0.5,
+        4,
+        8
+      ],
+      "to": [
+        15.5,
+        9,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#fabric_white",
+          "uv": [
+            0.5,
+            7,
+            15.5,
+            12
+          ]
+        },
+        "south": {
+          "texture": "#fabric_white",
+          "uv": [
+            0.5,
+            7,
+            15.5,
+            12
+          ]
+        },
+        "east": {
+          "texture": "#fabric_white",
+          "uv": [
+            0,
+            7,
+            8,
+            12
+          ]
+        },
+        "west": {
+          "texture": "#fabric_white",
+          "uv": [
+            8,
+            7,
+            16,
+            12
+          ]
+        },
+        "up": {
+          "texture": "#fabric_white",
+          "uv": [
+            0.5,
+            8,
+            15.5,
+            16
+          ]
+        },
+        "down": {
+          "texture": "#fabric_white",
+          "uv": [
+            0.5,
+            0,
+            15.5,
+            8
+          ]
+        }
+      }
+    }
+  ]
+}

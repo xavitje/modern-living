@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "modernliving:block/armchair_green"
+    },
+    "facing=east": {
+      "model": "modernliving:block/armchair_green",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "modernliving:block/armchair_green",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "modernliving:block/armchair_green",
+      "y": 270
+    }
+  }
+}

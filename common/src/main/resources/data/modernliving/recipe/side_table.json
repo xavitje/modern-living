@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "S",
+    "N",
+    "N"
+  ],
+  "key": {
+    "S": "minecraft:birch_slab",
+    "N": "minecraft:iron_nugget"
+  },
+  "result": {
+    "id": "modernliving:side_table",
+    "count": 1
+  }
+}

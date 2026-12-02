@@ -1,0 +1,17 @@
+// Shared settings for both loader projects. Each loader adds common/src as an extra source folder.
+subprojects {
+    version = rootProject.version
+    group = rootProject.group
+
+    plugins.withType(JavaPlugin).configureEach {
+        java {
+            toolchain.languageVersion = JavaLanguageVersion.of(25)
+        }
+        tasks.withType(JavaCompile).configureEach {
+            options.release = 25
+            options.encoding = 'UTF-8'
+        }
+        sourceSets.main.java.srcDir rootProject.file('common/src/main/java')
+        sourceSets.main.resources.srcDir rootProject.file('common/src/main/resources')
+    }
+}

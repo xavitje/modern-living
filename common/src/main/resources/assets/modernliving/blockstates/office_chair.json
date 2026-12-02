@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "modernliving:block/office_chair"
+    },
+    "facing=east": {
+      "model": "modernliving:block/office_chair",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "modernliving:block/office_chair",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "modernliving:block/office_chair",
+      "y": 270
+    }
+  }
+}

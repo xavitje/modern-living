@@ -1,0 +1,78 @@
+{
+  "parent": "block/block",
+  "textures": {
+    "white": "modernliving:block/white",
+    "microwave_off": "modernliving:block/microwave_off",
+    "particle": "modernliving:block/white"
+  },
+  "elements": [
+    {
+      "from": [
+        2,
+        0,
+        4
+      ],
+      "to": [
+        14,
+        8,
+        14
+      ],
+      "faces": {
+        "north": {
+          "texture": "#microwave_off",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#white",
+          "uv": [
+            2,
+            8,
+            14,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#white",
+          "uv": [
+            2,
+            8,
+            12,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#white",
+          "uv": [
+            4,
+            8,
+            14,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#white",
+          "uv": [
+            2,
+            4,
+            14,
+            14
+          ]
+        },
+        "down": {
+          "texture": "#white",
+          "uv": [
+            2,
+            2,
+            14,
+            12
+          ]
+        }
+      }
+    }
+  ]
+}

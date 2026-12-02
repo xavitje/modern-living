@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "modernliving:block/nightstand"
+    },
+    "facing=east": {
+      "model": "modernliving:block/nightstand",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "modernliving:block/nightstand",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "modernliving:block/nightstand",
+      "y": 270
+    }
+  }
+}

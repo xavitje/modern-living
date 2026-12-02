@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "modernliving:block/mirror"
+    },
+    "facing=east": {
+      "model": "modernliving:block/mirror",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "modernliving:block/mirror",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "modernliving:block/mirror",
+      "y": 270
+    }
+  }
+}

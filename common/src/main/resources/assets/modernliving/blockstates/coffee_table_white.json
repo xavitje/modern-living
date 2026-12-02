@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "modernliving:block/coffee_table_white"
+    },
+    "facing=east": {
+      "model": "modernliving:block/coffee_table_white",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "modernliving:block/coffee_table_white",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "modernliving:block/coffee_table_white",
+      "y": 270
+    }
+  }
+}

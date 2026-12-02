@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "W  ",
+    "WWW",
+    "NIN"
+  ],
+  "key": {
+    "W": "minecraft:gray_wool",
+    "N": "minecraft:iron_nugget",
+    "I": "minecraft:iron_ingot"
+  },
+  "result": {
+    "id": "modernliving:office_chair",
+    "count": 1
+  }
+}

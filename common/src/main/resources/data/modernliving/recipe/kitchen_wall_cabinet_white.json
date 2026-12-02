@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "PCP"
+  ],
+  "key": {
+    "P": "minecraft:birch_planks",
+    "C": "minecraft:chest"
+  },
+  "result": {
+    "id": "modernliving:kitchen_wall_cabinet_white",
+    "count": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "SSS",
+    "P C"
+  ],
+  "key": {
+    "S": "minecraft:birch_slab",
+    "P": "minecraft:stick",
+    "C": "minecraft:chest"
+  },
+  "result": {
+    "id": "modernliving:desk_oak",
+    "count": 1
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "modernliving:block/bookshelf"
+    },
+    "facing=east": {
+      "model": "modernliving:block/bookshelf",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "modernliving:block/bookshelf",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "modernliving:block/bookshelf",
+      "y": 270
+    }
+  }
+}

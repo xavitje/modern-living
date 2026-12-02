@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "TT",
+    "TT"
+  ],
+  "key": {
+    "T": "minecraft:iron_trapdoor"
+  },
+  "result": {
+    "id": "modernliving:garage_door",
+    "count": 4
+  }
+}

@@ -1,0 +1,25 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "MIT"
+
+[[mods]]
+modId = "modernliving"
+version = "${version}"
+displayName = "Modern Living"
+authors = "Rafi"
+description = '''Modern furniture with things that work: sofas you can sit on, a TV with channels, a fridge and kitchen cabinets for storage, a stove that cooks, a working sink, beds, a shower, a desk with a computer, lamps, a doorbell and a garage door.'''
+iconFile = "assets/modernliving/icon.png"
+
+[[dependencies.modernliving]]
+modId = "neoforge"
+type = "required"
+versionRange = "[26.3,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.modernliving]]
+modId = "minecraft"
+type = "required"
+versionRange = "[26.3,26.4)"
+ordering = "NONE"
+side = "BOTH"

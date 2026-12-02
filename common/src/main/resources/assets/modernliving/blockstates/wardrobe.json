@@ -1,0 +1,31 @@
+{
+  "variants": {
+    "facing=north,half=lower": {
+      "model": "modernliving:block/wardrobe"
+    },
+    "facing=north,half=upper": {
+      "model": "modernliving:block/wardrobe_upper"
+    },
+    "facing=east,half=lower": {
+      "model": "modernliving:block/wardrobe",
+      "y": 90
+    },
+    "facing=east,half=upper": {
+      "model": "modernliving:block/wardrobe_upper"
+    },
+    "facing=south,half=lower": {
+      "model": "modernliving:block/wardrobe",
+      "y": 180
+    },
+    "facing=south,half=upper": {
+      "model": "modernliving:block/wardrobe_upper"
+    },
+    "facing=west,half=lower": {
+      "model": "modernliving:block/wardrobe",
+      "y": 270
+    },
+    "facing=west,half=upper": {
+      "model": "modernliving:block/wardrobe_upper"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "W",
+    "T",
+    "S"
+  ],
+  "key": {
+    "W": "minecraft:white_wool",
+    "T": "minecraft:torch",
+    "S": "minecraft:stone_slab"
+  },
+  "result": {
+    "id": "modernliving:table_lamp",
+    "count": 1
+  }
+}

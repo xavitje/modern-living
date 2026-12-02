@@ -1,0 +1,31 @@
+{
+  "variants": {
+    "facing=north,half=lower": {
+      "model": "modernliving:block/fridge"
+    },
+    "facing=north,half=upper": {
+      "model": "modernliving:block/fridge_upper"
+    },
+    "facing=east,half=lower": {
+      "model": "modernliving:block/fridge",
+      "y": 90
+    },
+    "facing=east,half=upper": {
+      "model": "modernliving:block/fridge_upper"
+    },
+    "facing=south,half=lower": {
+      "model": "modernliving:block/fridge",
+      "y": 180
+    },
+    "facing=south,half=upper": {
+      "model": "modernliving:block/fridge_upper"
+    },
+    "facing=west,half=lower": {
+      "model": "modernliving:block/fridge",
+      "y": 270
+    },
+    "facing=west,half=upper": {
+      "model": "modernliving:block/fridge_upper"
+    }
+  }
+}

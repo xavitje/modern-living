@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "modernliving:block/toilet"
+    },
+    "facing=east": {
+      "model": "modernliving:block/toilet",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "modernliving:block/toilet",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "modernliving:block/toilet",
+      "y": 270
+    }
+  }
+}

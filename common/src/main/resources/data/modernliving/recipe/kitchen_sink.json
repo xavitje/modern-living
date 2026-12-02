@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "I I",
+    "MCM"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "M": "minecraft:quartz_slab",
+    "C": "minecraft:cauldron"
+  },
+  "result": {
+    "id": "modernliving:kitchen_sink",
+    "count": 1
+  }
+}

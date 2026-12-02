@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "modernliving:block/bathroom_sink"
+    },
+    "facing=east": {
+      "model": "modernliving:block/bathroom_sink",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "modernliving:block/bathroom_sink",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "modernliving:block/bathroom_sink",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "W W",
+    "WWW",
+    "S S"
+  ],
+  "key": {
+    "W": "minecraft:gray_wool",
+    "S": "minecraft:stick"
+  },
+  "result": {
+    "id": "modernliving:armchair_charcoal",
+    "count": 1
+  }
+}

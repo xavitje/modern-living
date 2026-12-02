@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "WW"
+  ],
+  "key": {
+    "W": "minecraft:white_carpet"
+  },
+  "result": {
+    "id": "modernliving:rug_white",
+    "count": 1
+  }
+}

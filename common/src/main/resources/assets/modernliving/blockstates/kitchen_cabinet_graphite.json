@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "modernliving:block/kitchen_cabinet_graphite"
+    },
+    "facing=east": {
+      "model": "modernliving:block/kitchen_cabinet_graphite",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "modernliving:block/kitchen_cabinet_graphite",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "modernliving:block/kitchen_cabinet_graphite",
+      "y": 270
+    }
+  }
+}

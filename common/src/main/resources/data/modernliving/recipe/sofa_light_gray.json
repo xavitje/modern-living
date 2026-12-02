@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "W  ",
+    "WWW",
+    "S S"
+  ],
+  "key": {
+    "W": "minecraft:light_gray_wool",
+    "S": "minecraft:stick"
+  },
+  "result": {
+    "id": "modernliving:sofa_light_gray",
+    "count": 2
+  }
+}

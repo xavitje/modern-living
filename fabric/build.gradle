@@ -1,0 +1,32 @@
+plugins {
+    id 'net.fabricmc.fabric-loom' version "${loom_version}"
+}
+
+base { archivesName = "modern-living-fabric" }
+
+dependencies {
+    minecraft "com.mojang:minecraft:${minecraft_version}"
+    implementation "net.fabricmc:fabric-loader:${loader_version}"
+    implementation "net.fabricmc.fabric-api:fabric-api:${fabric_api_version}"
+}
+
+loom {
+    runs {
+        client { }
+        server { }
+    }
+    mods {
+        modernliving { sourceSet sourceSets.main }
+    }
+}
+
+processResources {
+    def props = [version: project.version]
+    inputs.properties props
+    filesMatching("fabric.mod.json") { expand props }
+    exclude "META-INF/neoforge.mods.toml"
+}
+
+jar {
+    from(rootProject.file("LICENSE")) { rename { "LICENSE_modernliving" } }
+}

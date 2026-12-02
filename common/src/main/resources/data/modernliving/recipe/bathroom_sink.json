@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "I Q",
+    "PCP"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "Q": "minecraft:quartz_slab",
+    "P": "minecraft:birch_planks",
+    "C": "minecraft:cauldron"
+  },
+  "result": {
+    "id": "modernliving:bathroom_sink",
+    "count": 1
+  }
+}

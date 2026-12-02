@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "III",
+    "GFR"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "G": "minecraft:glass_pane",
+    "F": "minecraft:smoker",
+    "R": "minecraft:redstone"
+  },
+  "result": {
+    "id": "modernliving:microwave",
+    "count": 1
+  }
+}

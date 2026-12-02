@@ -1,0 +1,64 @@
+{
+  "variants": {
+    "facing=north,link=single": {
+      "model": "modernliving:block/sofa_white_link_single"
+    },
+    "facing=north,link=left": {
+      "model": "modernliving:block/sofa_white_link_left"
+    },
+    "facing=north,link=middle": {
+      "model": "modernliving:block/sofa_white_link_middle"
+    },
+    "facing=north,link=right": {
+      "model": "modernliving:block/sofa_white_link_right"
+    },
+    "facing=east,link=single": {
+      "model": "modernliving:block/sofa_white_link_single",
+      "y": 90
+    },
+    "facing=east,link=left": {
+      "model": "modernliving:block/sofa_white_link_left",
+      "y": 90
+    },
+    "facing=east,link=middle": {
+      "model": "modernliving:block/sofa_white_link_middle",
+      "y": 90
+    },
+    "facing=east,link=right": {
+      "model": "modernliving:block/sofa_white_link_right",
+      "y": 90
+    },
+    "facing=south,link=single": {
+      "model": "modernliving:block/sofa_white_link_single",
+      "y": 180
+    },
+    "facing=south,link=left": {
+      "model": "modernliving:block/sofa_white_link_left",
+      "y": 180
+    },
+    "facing=south,link=middle": {
+      "model": "modernliving:block/sofa_white_link_middle",
+      "y": 180
+    },
+    "facing=south,link=right": {
+      "model": "modernliving:block/sofa_white_link_right",
+      "y": 180
+    },
+    "facing=west,link=single": {
+      "model": "modernliving:block/sofa_white_link_single",
+      "y": 270
+    },
+    "facing=west,link=left": {
+      "model": "modernliving:block/sofa_white_link_left",
+      "y": 270
+    },
+    "facing=west,link=middle": {
+      "model": "modernliving:block/sofa_white_link_middle",
+      "y": 270
+    },
+    "facing=west,link=right": {
+      "model": "modernliving:block/sofa_white_link_right",
+      "y": 270
+    }
+  }
+}

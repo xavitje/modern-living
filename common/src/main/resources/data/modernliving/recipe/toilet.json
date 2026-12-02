@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "Q  ",
+    "QQQ",
+    " Q "
+  ],
+  "key": {
+    "Q": "minecraft:quartz_block"
+  },
+  "result": {
+    "id": "modernliving:toilet",
+    "count": 1
+  }
+}

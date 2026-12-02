@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "SSS",
+    "P P",
+    "P P"
+  ],
+  "key": {
+    "S": "minecraft:quartz_slab",
+    "P": "minecraft:quartz_block"
+  },
+  "result": {
+    "id": "modernliving:dining_table_white",
+    "count": 1
+  }
+}

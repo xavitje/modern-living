@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "SSS",
+    "N N"
+  ],
+  "key": {
+    "S": "minecraft:quartz_slab",
+    "N": "minecraft:iron_nugget"
+  },
+  "result": {
+    "id": "modernliving:coffee_table_white",
+    "count": 1
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "parent": "block/block",
+  "textures": {
+    "graphite": "modernliving:block/graphite",
+    "button_on": "modernliving:block/button_on",
+    "particle": "modernliving:block/graphite"
+  },
+  "elements": [
+    {
+      "from": [
+        6,
+        6,
+        15
+      ],
+      "to": [
+        10,
+        12,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#button_on",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#graphite",
+          "uv": [
+            6,
+            4,
+            10,
+            10
+          ]
+        },
+        "east": {
+          "texture": "#graphite",
+          "uv": [
+            0,
+            4,
+            1,
+            10
+          ]
+        },
+        "west": {
+          "texture": "#graphite",
+          "uv": [
+            15,
+            4,
+            16,
+            10
+          ]
+        },
+        "up": {
+          "texture": "#graphite",
+          "uv": [
+            6,
+            15,
+            10,
+            16
+          ]
+        },
+        "down": {
+          "texture": "#graphite",
+          "uv": [
+            6,
+            0,
+            10,
+            1
+          ]
+        }
+      }
+    }
+  ]
+}

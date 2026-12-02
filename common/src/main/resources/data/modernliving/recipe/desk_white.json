@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "SSS",
+    "P C"
+  ],
+  "key": {
+    "S": "minecraft:quartz_slab",
+    "P": "minecraft:stick",
+    "C": "minecraft:chest"
+  },
+  "result": {
+    "id": "modernliving:desk_white",
+    "count": 1
+  }
+}

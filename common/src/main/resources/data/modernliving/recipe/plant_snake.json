@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "L",
+    "P"
+  ],
+  "key": {
+    "L": "minecraft:sugar_cane",
+    "P": "minecraft:flower_pot"
+  },
+  "result": {
+    "id": "modernliving:plant_snake",
+    "count": 1
+  }
+}

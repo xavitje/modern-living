@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "WW"
+  ],
+  "key": {
+    "W": "minecraft:brown_carpet"
+  },
+  "result": {
+    "id": "modernliving:rug_camel",
+    "count": 1
+  }
+}

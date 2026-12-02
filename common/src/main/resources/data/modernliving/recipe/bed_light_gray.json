@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "WWW",
+    "PPP"
+  ],
+  "key": {
+    "W": "minecraft:light_gray_wool",
+    "P": "minecraft:birch_planks"
+  },
+  "result": {
+    "id": "modernliving:bed_light_gray",
+    "count": 1
+  }
+}

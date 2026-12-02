@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "W",
+    "I",
+    "I"
+  ],
+  "key": {
+    "W": "minecraft:gray_wool",
+    "I": "minecraft:iron_ingot"
+  },
+  "result": {
+    "id": "modernliving:bar_stool",
+    "count": 1
+  }
+}

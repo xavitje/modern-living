@@ -1,0 +1,147 @@
+{
+  "parent": "block/block",
+  "textures": {
+    "oak_plain": "modernliving:block/oak_plain",
+    "graphite_drawers": "modernliving:block/graphite_drawers",
+    "black": "modernliving:block/black",
+    "particle": "modernliving:block/oak_plain"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        1,
+        2
+      ],
+      "to": [
+        16,
+        8,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#graphite_drawers",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#oak_plain",
+          "uv": [
+            0,
+            8,
+            16,
+            15
+          ]
+        },
+        "east": {
+          "texture": "#oak_plain",
+          "uv": [
+            0,
+            8,
+            14,
+            15
+          ]
+        },
+        "west": {
+          "texture": "#oak_plain",
+          "uv": [
+            2,
+            8,
+            16,
+            15
+          ]
+        },
+        "up": {
+          "texture": "#oak_plain",
+          "uv": [
+            0,
+            2,
+            16,
+            16
+          ]
+        },
+        "down": {
+          "texture": "#oak_plain",
+          "uv": [
+            0,
+            0,
+            16,
+            14
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        1,
+        0,
+        3
+      ],
+      "to": [
+        15,
+        1,
+        15
+      ],
+      "faces": {
+        "north": {
+          "texture": "#black",
+          "uv": [
+            1,
+            15,
+            15,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#black",
+          "uv": [
+            1,
+            15,
+            15,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#black",
+          "uv": [
+            1,
+            15,
+            13,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#black",
+          "uv": [
+            3,
+            15,
+            15,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#black",
+          "uv": [
+            1,
+            3,
+            15,
+            15
+          ]
+        },
+        "down": {
+          "texture": "#black",
+          "uv": [
+            1,
+            1,
+            15,
+            13
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "modernliving:block/rug_white"
+    },
+    "facing=east": {
+      "model": "modernliving:block/rug_white",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "modernliving:block/rug_white",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "modernliving:block/rug_white",
+      "y": 270
+    }
+  }
+}

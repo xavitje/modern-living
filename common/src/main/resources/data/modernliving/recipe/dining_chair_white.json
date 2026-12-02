@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "P  ",
+    "PPP",
+    "S S"
+  ],
+  "key": {
+    "P": "minecraft:quartz_block",
+    "S": "minecraft:stick"
+  },
+  "result": {
+    "id": "modernliving:dining_chair_white",
+    "count": 2
+  }
+}

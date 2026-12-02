@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "MMM",
+    "PCP"
+  ],
+  "key": {
+    "M": "minecraft:quartz_slab",
+    "P": "minecraft:oak_planks",
+    "C": "minecraft:chest"
+  },
+  "result": {
+    "id": "modernliving:kitchen_cabinet_oak",
+    "count": 1
+  }
+}
