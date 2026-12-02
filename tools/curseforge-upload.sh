@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Uploads the built jars to CurseForge. Needs CF_TOKEN; RELEASE_TYPE = release|beta|alpha; DRY_RUN=1 only prints.
 set -euo pipefail
-PROJECT= # set to the CurseForge project id of Modern Living
+PROJECT=1846384
 [ -n "$PROJECT" ] || { echo "Set PROJECT in tools/curseforge-upload.sh first"; exit 1; }
 VERSION=$(grep '^version=' gradle.properties | cut -d= -f2)
 CHANGELOG="changelogs/$VERSION.md"
