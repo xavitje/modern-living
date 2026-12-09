@@ -9,7 +9,10 @@ import net.minecraft.resources.ResourceKey;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.common.Mod;
-import net.neoforged.neoforge.client.event.EntityRenderersEvent;
+import net.minecraft.client.core.registries.ClientRegistries;
+import net.minecraft.client.renderer.entity.EntityRendererProvider;
+import net.minecraft.core.registries.BuiltInRegistries;
+import nl.modernliving.entity.SeatEntity;
 import net.neoforged.neoforge.registries.RegisterEvent;
 
 import java.util.function.Function;
@@ -41,7 +44,8 @@ public final class ModernLivingNeoForge {
     /** Client-only classes stay behind this nested class so a dedicated server never loads them. */
     private static final class Client {
         static void init(IEventBus bus) {
-            bus.addListener(EntityRenderersEvent.RegisterRenderers.class, e -> e.registerEntityRenderer(MLEntities.SEAT, NoopRenderer::new));
+            // 26.4: renderers live in a client registry, keyed by the entity type's id.
+            bus.addListener(RegisterEvent.class, e -> e.register(ClientRegistries.ENTITY_RENDERER, BuiltInRegistries.ENTITY_TYPE.getKey(MLEntities.SEAT), () -> (EntityRendererProvider<SeatEntity>) NoopRenderer::new));
         }
     }
 }

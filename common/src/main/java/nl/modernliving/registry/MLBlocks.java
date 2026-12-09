@@ -17,7 +17,9 @@ import net.minecraft.world.item.DyeColor;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.resources.ResourceKey;
+import net.minecraft.world.level.block.sounds.BlockSoundSet;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
@@ -60,14 +62,14 @@ public final class MLBlocks {
         return s.getValue(FurnitureBlock.MODE) > 0 ? spec.light() : 0;
     }
 
-    private static SoundType sound(String name) {
+    private static ResourceKey<BlockSoundSet> sound(String name) {
         return switch (name) {
-            case "wool" -> SoundType.WOOL;
-            case "metal" -> SoundType.METAL;
-            case "stone" -> SoundType.STONE;
-            case "glass" -> SoundType.GLASS;
-            case "grass" -> SoundType.GRASS;
-            default -> SoundType.WOOD;
+            case "wool" -> BlockSoundSets.WOOL;
+            case "metal" -> BlockSoundSets.METAL;
+            case "stone" -> BlockSoundSets.STONE;
+            case "glass" -> BlockSoundSets.GLASS;
+            case "grass" -> BlockSoundSets.GRASS;
+            default -> BlockSoundSets.WOOD;
         };
     }
 
