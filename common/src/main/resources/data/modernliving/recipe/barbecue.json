@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "III",
+    "ICI",
+    "N N"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "C": "minecraft:charcoal",
+    "N": "minecraft:iron_nugget"
+  },
+  "result": {
+    "id": "modernliving:barbecue",
+    "count": 1
+  }
+}

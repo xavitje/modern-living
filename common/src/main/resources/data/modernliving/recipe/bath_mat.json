@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "WWW"
+  ],
+  "key": {
+    "W": "minecraft:light_gray_carpet"
+  },
+  "result": {
+    "id": "modernliving:bath_mat",
+    "count": 1
+  }
+}

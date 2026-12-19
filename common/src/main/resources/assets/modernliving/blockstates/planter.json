@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "modernliving:block/planter"
+    },
+    "facing=east": {
+      "model": "modernliving:block/planter",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "modernliving:block/planter",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "modernliving:block/planter",
+      "y": 270
+    }
+  }
+}

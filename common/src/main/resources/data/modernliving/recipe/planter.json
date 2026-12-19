@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "LLL",
+    "SSS"
+  ],
+  "key": {
+    "L": "minecraft:oak_leaves",
+    "S": "minecraft:smooth_stone_slab"
+  },
+  "result": {
+    "id": "modernliving:planter",
+    "count": 2
+  }
+}

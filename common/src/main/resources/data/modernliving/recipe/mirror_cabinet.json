@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "QGQ",
+    "QCQ"
+  ],
+  "key": {
+    "Q": "minecraft:quartz_slab",
+    "G": "minecraft:glass_pane",
+    "C": "minecraft:chest"
+  },
+  "result": {
+    "id": "modernliving:mirror_cabinet",
+    "count": 1
+  }
+}

@@ -1,0 +1,244 @@
+{
+  "variants": {
+    "facing=north,link=single,mode=0": {
+      "model": "modernliving:block/bathtub_link_single_mode_0"
+    },
+    "facing=north,link=single,mode=1": {
+      "model": "modernliving:block/bathtub_link_single_mode_1"
+    },
+    "facing=north,link=left,mode=0": {
+      "model": "modernliving:block/bathtub_link_left_mode_0"
+    },
+    "facing=north,link=left,mode=1": {
+      "model": "modernliving:block/bathtub_link_left_mode_1"
+    },
+    "facing=north,link=middle,mode=0": {
+      "model": "modernliving:block/bathtub_link_middle_mode_0"
+    },
+    "facing=north,link=middle,mode=1": {
+      "model": "modernliving:block/bathtub_link_middle_mode_1"
+    },
+    "facing=north,link=right,mode=0": {
+      "model": "modernliving:block/bathtub_link_right_mode_0"
+    },
+    "facing=north,link=right,mode=1": {
+      "model": "modernliving:block/bathtub_link_right_mode_1"
+    },
+    "facing=north,link=single,mode=2": {
+      "model": "modernliving:block/bathtub_link_single_mode_0"
+    },
+    "facing=north,link=single,mode=3": {
+      "model": "modernliving:block/bathtub_link_single_mode_0"
+    },
+    "facing=north,link=left,mode=2": {
+      "model": "modernliving:block/bathtub_link_left_mode_0"
+    },
+    "facing=north,link=left,mode=3": {
+      "model": "modernliving:block/bathtub_link_left_mode_0"
+    },
+    "facing=north,link=middle,mode=2": {
+      "model": "modernliving:block/bathtub_link_middle_mode_0"
+    },
+    "facing=north,link=middle,mode=3": {
+      "model": "modernliving:block/bathtub_link_middle_mode_0"
+    },
+    "facing=north,link=right,mode=2": {
+      "model": "modernliving:block/bathtub_link_right_mode_0"
+    },
+    "facing=north,link=right,mode=3": {
+      "model": "modernliving:block/bathtub_link_right_mode_0"
+    },
+    "facing=east,link=single,mode=0": {
+      "model": "modernliving:block/bathtub_link_single_mode_0",
+      "y": 90
+    },
+    "facing=east,link=single,mode=1": {
+      "model": "modernliving:block/bathtub_link_single_mode_1",
+      "y": 90
+    },
+    "facing=east,link=left,mode=0": {
+      "model": "modernliving:block/bathtub_link_left_mode_0",
+      "y": 90
+    },
+    "facing=east,link=left,mode=1": {
+      "model": "modernliving:block/bathtub_link_left_mode_1",
+      "y": 90
+    },
+    "facing=east,link=middle,mode=0": {
+      "model": "modernliving:block/bathtub_link_middle_mode_0",
+      "y": 90
+    },
+    "facing=east,link=middle,mode=1": {
+      "model": "modernliving:block/bathtub_link_middle_mode_1",
+      "y": 90
+    },
+    "facing=east,link=right,mode=0": {
+      "model": "modernliving:block/bathtub_link_right_mode_0",
+      "y": 90
+    },
+    "facing=east,link=right,mode=1": {
+      "model": "modernliving:block/bathtub_link_right_mode_1",
+      "y": 90
+    },
+    "facing=east,link=single,mode=2": {
+      "model": "modernliving:block/bathtub_link_single_mode_0",
+      "y": 90
+    },
+    "facing=east,link=single,mode=3": {
+      "model": "modernliving:block/bathtub_link_single_mode_0",
+      "y": 90
+    },
+    "facing=east,link=left,mode=2": {
+      "model": "modernliving:block/bathtub_link_left_mode_0",
+      "y": 90
+    },
+    "facing=east,link=left,mode=3": {
+      "model": "modernliving:block/bathtub_link_left_mode_0",
+      "y": 90
+    },
+    "facing=east,link=middle,mode=2": {
+      "model": "modernliving:block/bathtub_link_middle_mode_0",
+      "y": 90
+    },
+    "facing=east,link=middle,mode=3": {
+      "model": "modernliving:block/bathtub_link_middle_mode_0",
+      "y": 90
+    },
+    "facing=east,link=right,mode=2": {
+      "model": "modernliving:block/bathtub_link_right_mode_0",
+      "y": 90
+    },
+    "facing=east,link=right,mode=3": {
+      "model": "modernliving:block/bathtub_link_right_mode_0",
+      "y": 90
+    },
+    "facing=south,link=single,mode=0": {
+      "model": "modernliving:block/bathtub_link_single_mode_0",
+      "y": 180
+    },
+    "facing=south,link=single,mode=1": {
+      "model": "modernliving:block/bathtub_link_single_mode_1",
+      "y": 180
+    },
+    "facing=south,link=left,mode=0": {
+      "model": "modernliving:block/bathtub_link_left_mode_0",
+      "y": 180
+    },
+    "facing=south,link=left,mode=1": {
+      "model": "modernliving:block/bathtub_link_left_mode_1",
+      "y": 180
+    },
+    "facing=south,link=middle,mode=0": {
+      "model": "modernliving:block/bathtub_link_middle_mode_0",
+      "y": 180
+    },
+    "facing=south,link=middle,mode=1": {
+      "model": "modernliving:block/bathtub_link_middle_mode_1",
+      "y": 180
+    },
+    "facing=south,link=right,mode=0": {
+      "model": "modernliving:block/bathtub_link_right_mode_0",
+      "y": 180
+    },
+    "facing=south,link=right,mode=1": {
+      "model": "modernliving:block/bathtub_link_right_mode_1",
+      "y": 180
+    },
+    "facing=south,link=single,mode=2": {
+      "model": "modernliving:block/bathtub_link_single_mode_0",
+      "y": 180
+    },
+    "facing=south,link=single,mode=3": {
+      "model": "modernliving:block/bathtub_link_single_mode_0",
+      "y": 180
+    },
+    "facing=south,link=left,mode=2": {
+      "model": "modernliving:block/bathtub_link_left_mode_0",
+      "y": 180
+    },
+    "facing=south,link=left,mode=3": {
+      "model": "modernliving:block/bathtub_link_left_mode_0",
+      "y": 180
+    },
+    "facing=south,link=middle,mode=2": {
+      "model": "modernliving:block/bathtub_link_middle_mode_0",
+      "y": 180
+    },
+    "facing=south,link=middle,mode=3": {
+      "model": "modernliving:block/bathtub_link_middle_mode_0",
+      "y": 180
+    },
+    "facing=south,link=right,mode=2": {
+      "model": "modernliving:block/bathtub_link_right_mode_0",
+      "y": 180
+    },
+    "facing=south,link=right,mode=3": {
+      "model": "modernliving:block/bathtub_link_right_mode_0",
+      "y": 180
+    },
+    "facing=west,link=single,mode=0": {
+      "model": "modernliving:block/bathtub_link_single_mode_0",
+      "y": 270
+    },
+    "facing=west,link=single,mode=1": {
+      "model": "modernliving:block/bathtub_link_single_mode_1",
+      "y": 270
+    },
+    "facing=west,link=left,mode=0": {
+      "model": "modernliving:block/bathtub_link_left_mode_0",
+      "y": 270
+    },
+    "facing=west,link=left,mode=1": {
+      "model": "modernliving:block/bathtub_link_left_mode_1",
+      "y": 270
+    },
+    "facing=west,link=middle,mode=0": {
+      "model": "modernliving:block/bathtub_link_middle_mode_0",
+      "y": 270
+    },
+    "facing=west,link=middle,mode=1": {
+      "model": "modernliving:block/bathtub_link_middle_mode_1",
+      "y": 270
+    },
+    "facing=west,link=right,mode=0": {
+      "model": "modernliving:block/bathtub_link_right_mode_0",
+      "y": 270
+    },
+    "facing=west,link=right,mode=1": {
+      "model": "modernliving:block/bathtub_link_right_mode_1",
+      "y": 270
+    },
+    "facing=west,link=single,mode=2": {
+      "model": "modernliving:block/bathtub_link_single_mode_0",
+      "y": 270
+    },
+    "facing=west,link=single,mode=3": {
+      "model": "modernliving:block/bathtub_link_single_mode_0",
+      "y": 270
+    },
+    "facing=west,link=left,mode=2": {
+      "model": "modernliving:block/bathtub_link_left_mode_0",
+      "y": 270
+    },
+    "facing=west,link=left,mode=3": {
+      "model": "modernliving:block/bathtub_link_left_mode_0",
+      "y": 270
+    },
+    "facing=west,link=middle,mode=2": {
+      "model": "modernliving:block/bathtub_link_middle_mode_0",
+      "y": 270
+    },
+    "facing=west,link=middle,mode=3": {
+      "model": "modernliving:block/bathtub_link_middle_mode_0",
+      "y": 270
+    },
+    "facing=west,link=right,mode=2": {
+      "model": "modernliving:block/bathtub_link_right_mode_0",
+      "y": 270
+    },
+    "facing=west,link=right,mode=3": {
+      "model": "modernliving:block/bathtub_link_right_mode_0",
+      "y": 270
+    }
+  }
+}

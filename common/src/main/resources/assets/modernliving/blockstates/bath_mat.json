@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "modernliving:block/bath_mat"
+    },
+    "facing=east": {
+      "model": "modernliving:block/bath_mat",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "modernliving:block/bath_mat",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "modernliving:block/bath_mat",
+      "y": 270
+    }
+  }
+}

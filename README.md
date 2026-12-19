@@ -1,6 +1,6 @@
 # Modern Living
 
-Modern furniture that works, for Minecraft 26.3 on Fabric and NeoForge: 63 pieces for the living room, kitchen, bedroom, bathroom and study. See `curseforge/description.md` for the full list.
+Modern furniture that works, for Minecraft 26.4 on Fabric and NeoForge: 74 pieces for the living room, kitchen, bedroom, bathroom, study and garden. See `curseforge/description.md` for the full list.
 
 ## Building
 - `python3 tools/generate.py` regenerates every model, blockstate, item, loot table, recipe, translation, texture and `Catalog.java` from one catalogue. Edit the catalogue there, never the generated files.

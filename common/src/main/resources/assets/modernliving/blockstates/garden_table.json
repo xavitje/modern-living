@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "modernliving:block/garden_table"
+    },
+    "facing=east": {
+      "model": "modernliving:block/garden_table",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "modernliving:block/garden_table",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "modernliving:block/garden_table",
+      "y": 270
+    }
+  }
+}

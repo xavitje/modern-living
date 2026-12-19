@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "W  ",
+    "SSS",
+    "T T"
+  ],
+  "key": {
+    "W": "minecraft:white_wool",
+    "S": "minecraft:dark_oak_slab",
+    "T": "minecraft:stick"
+  },
+  "result": {
+    "id": "modernliving:garden_chair",
+    "count": 2
+  }
+}

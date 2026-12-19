@@ -342,3 +342,45 @@ def button(lit):
 
 def soil():
     return flat((76, 56, 40), 6, 23)
+
+
+def water():
+    rnd = random.Random(21)
+    im = Image.new("RGBA", (S, S))
+    for y in range(S):
+        for x in range(S):
+            n = rnd.uniform(-8, 8) + (10 if (x + y * 3) % 7 == 0 else 0)
+            im.putpixel((x, y), (clamp(84 + n), clamp(160 + n), clamp(226 + n), 200))
+    return im
+
+
+def washer_front(f=None):
+    """f = None: off; otherwise frame f of the turning drum."""
+    im = flat((240, 240, 238), 2, 22)
+    for x in range(S):
+        im.putpixel((x, 3), (200, 202, 206, 255))
+    im.putpixel((2, 1), (80, 220, 120, 255) if f is not None else (120, 122, 126, 255))
+    for x in (10, 12, 14):
+        im.putpixel((x, 1), (150, 152, 158, 255))
+    for y in range(5, 15):
+        for x in range(3, 13):
+            d = (x - 7.5) ** 2 + (y - 9.5) ** 2
+            if d <= 25:
+                c = (150, 154, 160) if d > 14 else (30, 32, 38) if f is None else (70, 130, 200)
+                im.putpixel((x, y), c + (255,))
+    if f is not None:  # laundry going round
+        for dx, dy in [((1, -2), (2, 1), (-1, 2), (-2, -1))[(f + k) % 4] for k in (0, 2)]:
+            im.putpixel((7 + dx, 9 + dy), (236, 240, 248, 255))
+    return im
+
+
+def grill(lit):
+    im = flat((30, 30, 34), 2, 23)
+    rnd = random.Random(24)
+    for y in range(1, 15):
+        for x in range(1, 15):
+            if y % 2:  # the grate
+                im.putpixel((x, y), (120, 122, 128, 255))
+            elif lit:  # glowing coals between the bars
+                im.putpixel((x, y), (clamp(rnd.uniform(190, 255)), clamp(rnd.uniform(60, 130)), 30, 255))
+    return im

@@ -66,6 +66,11 @@ tex("pillow", T.pillow())
 tex("ribbed", T.ribbed((238, 238, 236)))
 tex("button_on", T.button(True))
 tex("button_off", T.button(False))
+tex("water", T.water())
+tex("washer_off", T.washer_front())
+tex("washer_on", T.frames(T.washer_front, 4), {"animation": {"frametime": 4}})
+tex("grill_on", T.grill(True))
+tex("grill_off", T.grill(False))
 tex("fridge_front", T.fridge_front())
 tex("stove_top_on", T.stove_top(True))
 tex("stove_top_off", T.stove_top(False))
@@ -326,6 +331,67 @@ piece("mirror", "Mirror", "Spiegel", "bathroom",
       lambda s: [B(2, 2, 15, 14, 14, 16, "black"), B(3, 3, 14.9, 13, 13, 15, None, {"north": "mirror"}, shape=False)],
       sound="glass", recipe=R(["NGN"], {"N": "iron_nugget", "G": "glass_pane"}))
 
+
+def bathtub(s):
+    link = s.get("link", "single")
+    lo, hi = link in ("single", "right"), link in ("single", "left")  # an end wall on the -x / +x side
+    b = [B(0, 0, 1, 16, 2, 15, "white"), B(0, 2, 1, 16, 9, 3, "white"), B(0, 2, 13, 16, 9, 15, "white")]
+    if lo:
+        b += [B(0, 2, 3, 2, 9, 13, "white"), B(0.5, 9, 7.5, 1.5, 12, 8.5, "chrome", shape=False),
+              B(1.5, 11, 7.5, 4, 12, 8.5, "chrome", shape=False)]
+    if hi:
+        b.append(B(14, 2, 3, 16, 9, 13, "white"))
+    if s.get("mode"):
+        b.append(B(2 if lo else 0, 2, 3, 14 if hi else 16, 7, 13, "water", shape=False))
+    return b
+
+
+piece("bathtub", "Bathtub", "Ligbad", "bathroom", bathtub, seat=0.1, modes=2, links=True, sound="stone",
+      variants=[{"link": l, "mode": m} for l in ("single", "left", "middle", "right") for m in (0, 1)],
+      shape_state={"link": "single", "mode": 0}, recipe=R(["Q Q", "QQQ"], {"Q": "quartz_block"}, 2))
+piece("washing_machine", "Washing Machine", "Wasmachine", "bathroom",
+      lambda s: [B(0, 0, 1, 16, 16, 16, "white", {"north": "washer_on" if s.get("mode") else "washer_off"})],
+      slots=9, modes=2, sound="metal", variants=[{"mode": 0}, {"mode": 1}],
+      recipe=R(["III", "IGI", "IRI"], {"I": "iron_ingot", "G": "glass_pane", "R": "redstone"}))
+piece("towel_rail", "Towel Rail", "Handdoekenrek", "bathroom",
+      lambda s: [B(2, 10, 14, 3, 12, 16, "chrome"), B(13, 10, 14, 14, 12, 16, "chrome"), B(2, 11, 14, 14, 12, 15, "chrome"),
+                 B(4, 4, 13.5, 12, 12.5, 15.5, "fabric_white")],
+      sound="metal", recipe=R(["NWN"], {"N": "iron_nugget", "W": "white_wool"}))
+piece("bath_mat", "Bath Mat", "Badmat", "bathroom", lambda s: [B(1, 0, 3, 15, 1, 13, "rug_light_gray")], sound="wool",
+      recipe=R(["WWW"], {"W": "light_gray_carpet"}))
+piece("mirror_cabinet", "Mirror Cabinet", "Spiegelkast", "bathroom",
+      lambda s: [B(1, 3, 11, 15, 15, 16, "white", {"north": "mirror"})], slots=9, sound="glass",
+      recipe=R(["QGQ", "QCQ"], {"Q": "quartz_slab", "G": "glass_pane", "C": "chest"}))
+
+# ---- garden
+
+piece("garden_chair", "Garden Chair", "Tuinstoel", "garden",
+      lambda s: legs(2, 2, 14, 14, 5, "walnut") + [B(2, 5, 2, 14, 7, 14, "walnut"), B(3, 7, 3, 13, 9, 12, "fabric_white"),
+                                                   B(2, 7, 12, 14, 17, 14, "walnut"), B(2, 7, 2, 3, 11, 12, "walnut"),
+                                                   B(13, 7, 2, 14, 11, 12, "walnut")],
+      seat=0.5, recipe=R(["W  ", "SSS", "T T"], {"W": "white_wool", "S": "dark_oak_slab", "T": "stick"}, 2))
+piece("garden_table", "Garden Table", "Tuintafel", "garden",
+      lambda s: legs(1, 1, 15, 15, 13, "walnut", 2) + [B(0, 13, 0, 16, 15, 16, "walnut")],
+      recipe=R(["SSS", "T T"], {"S": "dark_oak_slab", "T": "stick"}))
+piece("parasol", "Parasol", "Parasol", "garden",
+      lambda s: [B(5, 0, 5, 11, 2, 11, "graphite"), B(7.5, 2, 7.5, 8.5, 31, 8.5, "chrome")] + (
+          [B(6.5, 14, 6.5, 9.5, 30, 9.5, "fabric_white", shape=False)] if s.get("mode") else
+          [B(-8, 28, -8, 24, 29, 24, "fabric_white", shape=False), B(-3, 29, -3, 19, 30, 19, "fabric_white", shape=False),
+           B(3, 30, 3, 13, 31, 13, "fabric_white", shape=False)]),
+      kind="tall", modes=2, sound="wool", variants=[{"mode": 0}, {"mode": 1}], shape_state={"mode": 0},
+      recipe=R(["WWW", " S ", " S "], {"W": "white_wool", "S": "stick"}))
+piece("barbecue", "Barbecue", "Barbecue", "garden",
+      lambda s: legs(3, 3, 13, 13, 8, "black") + [B(2, 8, 2, 14, 12, 14, "black", {"up": "grill_on" if s.get("lit") else "grill_off"}),
+                                                  B(14, 11, 4, 16, 12, 12, "walnut")],
+      kind="appliance", sound="metal", variants=[{"lit": False}, {"lit": True}],
+      recipe=R(["III", "ICI", "N N"], {"I": "iron_ingot", "C": "charcoal", "N": "iron_nugget"}))
+piece("planter", "Planter with Hedge", "Plantenbak met haag", "garden",
+      lambda s: [B(0, 0, 3, 16, 7, 13, "graphite"), B(1, 7, 4, 15, 15, 12, "leaves")], sound="stone",
+      recipe=R(["LLL", "SSS"], {"L": "oak_leaves", "S": "smooth_stone_slab"}, 2))
+piece("garden_lamp", "Garden Lamp", "Tuinlamp", "garden",
+      lambda s: [B(6, 0, 6, 10, 10, 10, "graphite"), B(6.5, 10, 6.5, 9.5, 14, 9.5, lamp_tex(s)), B(6, 14, 6, 10, 15, 10, "graphite")],
+      recipe=R(["G", "T", "I"], {"G": "glass_pane", "T": "torch", "I": "iron_ingot"}), **dict(LAMP, light=13))
+
 # ---- study / garage
 
 for w, en, nl, top, slab in (("oak", "Oak", "Eiken", "oak_plain", "birch_slab"), ("white", "White", "Wit", "white", "quartz_slab")):
@@ -404,16 +470,16 @@ def main():
                  {"textures": {"particle": model_json(p["draw"](p["variants"][0]))["textures"]["particle"]}})
         # blockstate
         variants = {}
-        looks = list(p["variants"])
-        if "mode" in looks[0]:  # MODE runs 0..3 for every piece; the unused values look like "off"
-            looks += [dict(looks[0], mode=m) for m in range(len(looks), 4)]
+        looks = [(st, st) for st in p["variants"]]  # (state, the look it uses)
+        if "mode" in p["variants"][0]:  # MODE runs 0..3 for every piece; the unused values look like "off"
+            looks += [(dict(st, mode=m), st) for st in p["variants"] if st["mode"] == 0 for m in range(1 + max(v["mode"] for v in p["variants"]), 4)]
         for facing, y in ROT.items():
-            for st in looks:
+            for st, look in looks:
                 keys = [f"facing={facing}"] + [f"{k}={str(v).lower()}" for k, v in st.items()]
                 halves = [("half=lower", None), ("half=upper", id + "_upper")] if p["kind"] == "tall" else [(None, None)]
                 for half, override in halves:
                     k = ",".join(keys + ([half] if half else []))
-                    m = {"model": f"{NS}:block/{override or models[json.dumps(dict(st, mode=0) if st.get("mode", 0) >= len(p["variants"]) else st, sort_keys=True)]}"}
+                    m = {"model": f"{NS}:block/{override or models[json.dumps(look, sort_keys=True)]}"}
                     if y and not override:
                         m["y"] = y
                     variants[k] = m

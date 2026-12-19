@@ -2,7 +2,7 @@
 
 **Modern furniture that actually works.** Sit on the sofa, cook on the stove, take a shower, sleep in a low modern bed, watch TV and open your garage with one click.
 
-Modern Living adds **63 pieces of furniture** for five rooms, in a clean modern style that fits a white villa, a city apartment or a cosy cabin. Everything is craftable in survival.
+Modern Living adds **74 pieces of furniture** for five rooms and the garden, in a clean modern style that fits a white villa, a city apartment or a cosy cabin. Everything is craftable in survival.
 
 ---
 
@@ -28,7 +28,16 @@ Modern Living adds **63 pieces of furniture** for five rooms, in a clean modern 
 ## 🛁 Bathroom
 - **Shower** – click to turn it on: water and sound
 - **Toilet** – sit on it, or sneak-click to flush
-- Bathroom sink with a tap, mirror
+- **Bathtub** – put two or three next to each other for a long bath; sit in it, sneak-click to fill it with water
+- **Washing machine** – 9 slots, sneak-click to start the drum
+- Bathroom sink with a tap, mirror, mirror cabinet (9 slots), towel rail, bath mat
+
+## 🌿 Garden & terrace
+- **Barbecue** – grills food like a smoker
+- **Parasol** – two blocks high, click to open or close it
+- Garden chairs with a cushion, garden table
+- **Planter with a hedge** – put them in a row for a green border
+- Garden lamp – click or use redstone
 
 ## 💻 Study & garage
 - Desks with drawers, office chair
@@ -41,16 +50,17 @@ Modern Living adds **63 pieces of furniture** for five rooms, in a clean modern 
 ## How to use
 - **Right-click** chairs, sofas, stools and the toilet to sit down
 - **Right-click** cabinets, the fridge, wardrobes and desks to open their storage
-- **Right-click** TVs, lamps, computers and the shower to switch them; **sneak + right-click** the toilet to flush it
+- **Right-click** TVs, lamps, computers, the parasol and the shower to switch them; **sneak + right-click** the toilet to flush it, the bathtub to fill it and the washing machine to start it
 - Lamps, lights and the garage door also react to **redstone**
 
 ## Requirements
-- Minecraft **26.3**
+- Minecraft **26.4** (0.1.0 is for 26.3)
 - **Fabric** (with Fabric API) or **NeoForge**
 - Install it on the server and on every client
 
 ## Also by me
 - **Smartphone Plus** – a working phone in Minecraft: chat, photos, Blockgram, maps and more
 - **Joyride Vehicles** – scooters, golf carts, cars, karts, motorbikes and caravans
+- **Cozy Kitchen** – crops, a cooking pot, a frying pan and 31 dishes
 
 Ideas or a bug? Leave a comment – new furniture comes with every update.
