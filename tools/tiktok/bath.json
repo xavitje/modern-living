@@ -1,0 +1,13 @@
+[
+ {"name": "b1", "dur": 2.8, "cam": [[0, 2.5, -58.5, 39.3, 0, 5], [2.8, 2.5, -58.6, 41.0, 0, 7]],
+  "pre": ["setblock 0 -60 43 modernliving:bathtub[facing=east,link=right,mode=1]", "setblock 0 -60 44 modernliving:bathtub[facing=east,link=left,mode=1]", "setblock 4 -60 42 modernliving:washing_machine[facing=west,mode=1]"]},
+ {"name": "b2", "dur": 1.55, "cam": [[0, 3.3, -58.6, 40.5, -6, 8], [1.55, 1.9, -58.6, 40.9, 6, 8]]},
+ {"name": "b3", "dur": 2.3, "cam": [[0, 2.6, -58.4, 41.6, 41, 20], [2.3, 2.2, -58.5, 42.2, 43, 25]],
+  "pre": ["setblock 0 -60 43 modernliving:bathtub[facing=east,link=right,mode=0]", "setblock 0 -60 44 modernliving:bathtub[facing=east,link=left,mode=0]"],
+  "events": [[0.55, "setblock 0 -60 43 modernliving:bathtub[facing=east,link=right,mode=1]"], [0.56, "setblock 0 -60 44 modernliving:bathtub[facing=east,link=left,mode=1]"]]},
+ {"name": "b4", "dur": 1.95, "cam": [[0, 1.8, -59.3, 42.3, -86, 3], [1.95, 2.6, -59.4, 42.45, -88, 3]],
+  "pre": ["setblock 4 -60 42 modernliving:washing_machine[facing=west,mode=0]"],
+  "events": [[0.35, "setblock 4 -60 42 modernliving:washing_machine[facing=west,mode=1]"]]},
+ {"name": "b5", "dur": 2.65, "cam": [[0, 2.5, -58.8, 42.0, -30, 2], [1.15, 2.5, -58.8, 42.2, 14, 6], [2.65, 2.5, -58.7, 42.7, 0, -7]]},
+ {"name": "b6", "dur": 2.5, "cam": [[0, 2.5, -58.6, 40.3, 0, 6], [2.5, 2.5, -58.5, 39.3, 0, 5]]}
+]

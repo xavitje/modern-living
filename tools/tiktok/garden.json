@@ -1,0 +1,12 @@
+[
+ {"name": "g1", "dur": 2.85, "cam": [[0, 2.5, -58.4, 60.3, 0, 6], [2.85, 2.5, -58.5, 62.0, 0, 8]],
+  "pre": ["time set noon", "setblock 0 -60 63 modernliving:barbecue[facing=east,lit=true]", "setblock 2 -60 66 modernliving:parasol[facing=north,half=lower,mode=0]", "setblock 2 -59 66 modernliving:parasol[facing=north,half=upper,mode=0]"]},
+ {"name": "g2", "dur": 2.7, "cam": [[0, 2.3, -58.9, 62.2, 54, 13], [2.7, 1.9, -58.9, 62.5, 56, 16]],
+  "pre": ["setblock 0 -60 63 modernliving:barbecue[facing=east,lit=false]"],
+  "events": [[0.6, "setblock 0 -60 63 modernliving:barbecue[facing=east,lit=true]"]]},
+ {"name": "g3", "dur": 2.5, "cam": [[0, 2.5, -58.3, 62.4, 0, -6], [2.5, 2.5, -58.3, 62.9, 0, -8]],
+  "events": [[0.7, "setblock 2 -60 66 modernliving:parasol[facing=north,half=lower,mode=1]"], [0.71, "setblock 2 -59 66 modernliving:parasol[facing=north,half=upper,mode=1]"], [1.5, "setblock 2 -60 66 modernliving:parasol[facing=north,half=lower,mode=0]"], [1.51, "setblock 2 -59 66 modernliving:parasol[facing=north,half=upper,mode=0]"]]},
+ {"name": "g4", "dur": 3.7, "cam": [[0, 2.5, -58.6, 63.0, -20, 8], [1.7, 2.5, -58.6, 63.0, 20, 8], [3.7, 2.5, -58.4, 61.2, 0, 6]],
+  "events": [[1.75, "time set midnight"]]},
+ {"name": "g5", "dur": 2.05, "cam": [[0, 2.5, -58.45, 61.0, 0, 6.5], [2.05, 2.5, -58.4, 60.3, 0, 6]], "pre": ["time set noon"]}
+]
