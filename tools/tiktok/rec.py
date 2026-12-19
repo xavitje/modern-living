@@ -42,6 +42,8 @@ def record(r, shot):
     for c in shot.get("pre", []):
         r.cmd(c)
     r.cmd("tp @e[tag=cam] %.3f %.3f %.3f %.2f %.2f" % tuple(shot["cam"][0][1:]))
+    for sel, keys in shot.get("move", {}).items():
+        r.cmd("tp %s %.3f %.3f %.3f %.2f %.2f" % (sel, *keys[0][1:]))
     time.sleep(4)
     raw = os.path.join(HERE, "raw", name + ".mkv")
     os.makedirs(os.path.dirname(raw), exist_ok=True)
@@ -57,6 +59,8 @@ def record(r, shot):
         while events and events[0][0] <= t:
             r.cmd(events.pop(0)[1])
         r.cmd("tp @e[tag=cam] %.3f %.3f %.3f %.2f %.2f" % tuple(at(shot["cam"], t)))
+        for sel, keys in shot.get("move", {}).items():  # anything else that moves (a vehicle driving past)
+            r.cmd("tp %s %.3f %.3f %.3f %.2f %.2f" % (sel, *at(keys, t)))
         time.sleep(max(0, step - (time.time() - t0) % step))
     ff.wait()
     out = os.path.join(HERE, "raw", name + ".mp4")

@@ -1,0 +1,232 @@
+[
+ {
+  "name": "l1",
+  "dur": 2.35,
+  "pre": [
+   "time set noon",
+   "fill 0 -60 79 4 -57 79 minecraft:air",
+   "fill 1 -57 80 3 -57 80 minecraft:light[level=15]",
+   "setblock 2 -58 82 minecraft:light[level=15]",
+   "setblock 1 -57 84 minecraft:light[level=15]",
+   "setblock 3 -57 84 minecraft:light[level=15]",
+   "setblock 2 -59 79 minecraft:light[level=15]",
+   "setblock 4 -60 85 modernliving:floor_lamp[facing=north,mode=1]",
+   "setblock 1 -58 85 modernliving:wall_light[facing=north,mode=1]",
+   "setblock 3 -58 85 modernliving:wall_light[facing=north,mode=1]",
+   "setblock 2 -57 83 modernliving:ceiling_lamp[facing=north,mode=1]",
+   "setblock 2 -59 85 modernliving:tv[facing=north,mode=1]",
+   "setblock 3 -60 81 modernliving:sofa_blue[facing=south,link=right]",
+   "setblock 2 -60 81 modernliving:sofa_blue[facing=south,link=middle]",
+   "setblock 1 -60 81 modernliving:sofa_blue[facing=south,link=left]"
+  ],
+  "cam": [
+   [
+    0,
+    2.5,
+    -58.3,
+    79.3,
+    0,
+    8
+   ],
+   [
+    2.35,
+    2.5,
+    -58.2,
+    80.5,
+    0,
+    9
+   ]
+  ]
+ },
+ {
+  "name": "l2",
+  "dur": 1.35,
+  "cam": [
+   [
+    0,
+    2.5,
+    -58.5,
+    82.5,
+    0,
+    2
+   ],
+   [
+    1.35,
+    2.5,
+    -58.55,
+    83.3,
+    0,
+    1
+   ]
+  ]
+ },
+ {
+  "name": "l3",
+  "dur": 2.45,
+  "cam": [
+   [
+    0,
+    2.5,
+    -58.55,
+    83.7,
+    0,
+    0
+   ],
+   [
+    2.45,
+    2.5,
+    -58.55,
+    84.1,
+    0,
+    0
+   ]
+  ],
+  "events": [
+   [
+    0.55,
+    "setblock 2 -59 85 modernliving:tv[facing=north,mode=2]"
+   ],
+   [
+    1.25,
+    "setblock 2 -59 85 modernliving:tv[facing=north,mode=3]"
+   ],
+   [
+    1.95,
+    "setblock 2 -59 85 modernliving:tv[facing=north,mode=1]"
+   ]
+  ]
+ },
+ {
+  "name": "l4",
+  "dur": 2.45,
+  "pre": [
+   "fill 0 -60 79 4 -57 79 minecraft:white_concrete",
+   "fill 1 -60 81 3 -60 81 minecraft:air",
+   "setblock 4 -60 83 minecraft:air"
+  ],
+  "cam": [
+   [
+    0,
+    4.4,
+    -58.2,
+    84.7,
+    153,
+    13
+   ],
+   [
+    2.45,
+    4.3,
+    -58.3,
+    84.4,
+    154,
+    14
+   ]
+  ],
+  "events": [
+   [
+    0.3,
+    "setblock 3 -60 81 modernliving:sofa_blue[facing=south,link=single]"
+   ],
+   [
+    0.95,
+    "setblock 2 -60 81 modernliving:sofa_blue[facing=south,link=left]"
+   ],
+   [
+    1.6,
+    "setblock 1 -60 81 modernliving:sofa_blue[facing=south,link=left]"
+   ]
+  ]
+ },
+ {
+  "name": "l5",
+  "dur": 2.25,
+  "pre": [
+   "time set midnight",
+   "setblock 4 -60 83 modernliving:armchair_blue[facing=west]",
+   "fill 1 -57 80 3 -57 80 minecraft:air",
+   "setblock 2 -58 82 minecraft:air",
+   "setblock 1 -57 84 minecraft:air",
+   "setblock 3 -57 84 minecraft:air",
+   "setblock 2 -59 79 minecraft:air",
+   "setblock 4 -60 85 modernliving:floor_lamp[facing=north,mode=0]",
+   "setblock 1 -58 85 modernliving:wall_light[facing=north,mode=0]",
+   "setblock 3 -58 85 modernliving:wall_light[facing=north,mode=0]",
+   "setblock 2 -57 83 modernliving:ceiling_lamp[facing=north,mode=0]"
+  ],
+  "cam": [
+   [
+    0,
+    2.5,
+    -58.3,
+    80.3,
+    0,
+    8
+   ],
+   [
+    2.25,
+    2.5,
+    -58.3,
+    80.5,
+    0,
+    8
+   ]
+  ],
+  "events": [
+   [
+    0.35,
+    "setblock 4 -60 85 modernliving:floor_lamp[facing=north,mode=1]"
+   ],
+   [
+    0.9,
+    "setblock 1 -58 85 modernliving:wall_light[facing=north,mode=1]"
+   ],
+   [
+    0.91,
+    "setblock 3 -58 85 modernliving:wall_light[facing=north,mode=1]"
+   ],
+   [
+    1.45,
+    "setblock 2 -57 83 modernliving:ceiling_lamp[facing=north,mode=1]"
+   ]
+  ]
+ },
+ {
+  "name": "l6",
+  "dur": 2.35,
+  "pre": [
+   "time set noon",
+   "fill 0 -60 79 4 -57 79 minecraft:air",
+   "fill 1 -57 80 3 -57 80 minecraft:light[level=15]",
+   "setblock 2 -58 82 minecraft:light[level=15]",
+   "setblock 1 -57 84 minecraft:light[level=15]",
+   "setblock 3 -57 84 minecraft:light[level=15]",
+   "setblock 2 -59 79 minecraft:light[level=15]",
+   "setblock 4 -60 85 modernliving:floor_lamp[facing=north,mode=1]",
+   "setblock 1 -58 85 modernliving:wall_light[facing=north,mode=1]",
+   "setblock 3 -58 85 modernliving:wall_light[facing=north,mode=1]",
+   "setblock 2 -57 83 modernliving:ceiling_lamp[facing=north,mode=1]",
+   "setblock 2 -59 85 modernliving:tv[facing=north,mode=1]",
+   "setblock 3 -60 81 modernliving:sofa_blue[facing=south,link=right]",
+   "setblock 2 -60 81 modernliving:sofa_blue[facing=south,link=middle]",
+   "setblock 1 -60 81 modernliving:sofa_blue[facing=south,link=left]"
+  ],
+  "cam": [
+   [
+    0,
+    2.5,
+    -58.2,
+    80.5,
+    0,
+    9
+   ],
+   [
+    2.35,
+    2.5,
+    -58.3,
+    79.3,
+    0,
+    8
+   ]
+  ]
+ }
+]

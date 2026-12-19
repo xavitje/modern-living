@@ -1,0 +1,186 @@
+[
+ {
+  "name": "k1",
+  "dur": 2.15,
+  "pre": [
+   "setblock 1 -59 102 cozykitchen:pizza[facing=north,servings=4]",
+   "setblock 2 -59 102 cozykitchen:roast_chicken[facing=north,servings=4]",
+   "setblock 3 -59 102 cozykitchen:apple_pie[facing=north,servings=4]"
+  ],
+  "cam": [
+   [
+    0,
+    2.5,
+    -57.8,
+    99.4,
+    0,
+    24
+   ],
+   [
+    2.15,
+    2.5,
+    -57.9,
+    100.2,
+    0,
+    27
+   ]
+  ]
+ },
+ {
+  "name": "k2",
+  "dur": 2.75,
+  "cam": [
+   [
+    0,
+    3.9,
+    -58.2,
+    100.35,
+    0,
+    36
+   ],
+   [
+    2.75,
+    1.1,
+    -58.2,
+    100.35,
+    0,
+    36
+   ]
+  ]
+ },
+ {
+  "name": "k3",
+  "dur": 2.45,
+  "cam": [
+   [
+    0,
+    1.5,
+    -58.0,
+    100.85,
+    0,
+    38
+   ],
+   [
+    2.45,
+    1.5,
+    -58.05,
+    101.0,
+    0,
+    39
+   ]
+  ],
+  "events": [
+   [
+    0.5,
+    "setblock 1 -59 102 cozykitchen:pizza[facing=north,servings=3]"
+   ],
+   [
+    1.1,
+    "setblock 1 -59 102 cozykitchen:pizza[facing=north,servings=2]"
+   ],
+   [
+    1.7,
+    "setblock 1 -59 102 cozykitchen:pizza[facing=north,servings=1]"
+   ]
+  ]
+ },
+ {
+  "name": "k4",
+  "dur": 1.35,
+  "cam": [
+   [
+    0,
+    3.5,
+    -58.0,
+    100.85,
+    0,
+    38
+   ],
+   [
+    1.35,
+    3.5,
+    -58.05,
+    101.0,
+    0,
+    39
+   ]
+  ],
+  "events": [
+   [
+    0.65,
+    "setblock 3 -59 102 cozykitchen:apple_pie[facing=north,servings=3]"
+   ]
+  ]
+ },
+ {
+  "name": "k5",
+  "dur": 1.35,
+  "cam": [
+   [
+    0,
+    1.9,
+    -58.35,
+    100.75,
+    0,
+    52
+   ],
+   [
+    1.35,
+    1.9,
+    -58.42,
+    100.82,
+    0,
+    54
+   ]
+  ]
+ },
+ {
+  "name": "k6",
+  "dur": 1.35,
+  "cam": [
+   [
+    0,
+    3.1,
+    -58.35,
+    100.75,
+    0,
+    52
+   ],
+   [
+    1.35,
+    3.1,
+    -58.42,
+    100.82,
+    0,
+    54
+   ]
+  ]
+ },
+ {
+  "name": "k7",
+  "dur": 1.65,
+  "pre": [
+   "setblock 1 -59 102 cozykitchen:pizza[facing=north,servings=4]",
+   "setblock 2 -59 102 cozykitchen:roast_chicken[facing=north,servings=4]",
+   "setblock 3 -59 102 cozykitchen:apple_pie[facing=north,servings=4]"
+  ],
+  "cam": [
+   [
+    0,
+    2.5,
+    -57.9,
+    100.2,
+    0,
+    27
+   ],
+   [
+    1.65,
+    2.5,
+    -57.8,
+    99.4,
+    0,
+    24
+   ]
+  ]
+ }
+]
